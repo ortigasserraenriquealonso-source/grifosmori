@@ -1,9 +1,9 @@
 {
-  "actualizado_utc": "2026-12-15T19:38:59+00:00",
-  "actualizado_lima": "15/12/2026 14:38",
-  "precios_desde": "2026-12-12T14:54:47+00:00",
-  "precios_desde_lima": "12/12/2026",
-  "cambio_en_esta_lectura": false,
+  "actualizado_utc": "2026-12-16T06:39:04+00:00",
+  "actualizado_lima": "16/12/2026 01:39",
+  "precios_desde": "2026-12-16T06:39:04+00:00",
+  "precios_desde_lima": "16/12/2026",
+  "cambio_en_esta_lectura": true,
   "fuente": "Facilito — Osinergmin",
   "fuente_url": "https://www.facilito.gob.pe",
   "codigo_osinergmin": "7675",
@@ -13,13 +13,13 @@
     {
       "producto": "Diésel B5 S-50 UV",
       "oficial": "Diesel B5 S-50 UV",
-      "precio": 19.29,
+      "precio": 18.69,
       "estrella": true
     },
     {
       "producto": "Gasohol Premium",
       "oficial": "GASOHOL PREMIUM",
-      "precio": 21.99,
+      "precio": 20.59,
       "estrella": false
     },
     {
