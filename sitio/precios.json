@@ -1,9 +1,9 @@
 {
-  "actualizado_utc": "2026-12-16T06:39:04+00:00",
-  "actualizado_lima": "16/12/2026 01:39",
+  "actualizado_utc": "2026-12-16T11:47:59+00:00",
+  "actualizado_lima": "16/12/2026 06:47",
   "precios_desde": "2026-12-16T06:39:04+00:00",
   "precios_desde_lima": "16/12/2026",
-  "cambio_en_esta_lectura": true,
+  "cambio_en_esta_lectura": false,
   "fuente": "Facilito — Osinergmin",
   "fuente_url": "https://www.facilito.gob.pe",
   "codigo_osinergmin": "7675",
