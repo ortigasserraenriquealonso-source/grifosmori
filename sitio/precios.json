@@ -1,9 +1,9 @@
 {
-  "actualizado_utc": "2026-12-17T18:29:59+00:00",
-  "actualizado_lima": "17/12/2026 13:29",
-  "precios_desde": "2026-12-16T06:39:04+00:00",
-  "precios_desde_lima": "16/12/2026",
-  "cambio_en_esta_lectura": false,
+  "actualizado_utc": "2026-12-17T22:53:36+00:00",
+  "actualizado_lima": "17/12/2026 17:53",
+  "precios_desde": "2026-12-17T22:53:36+00:00",
+  "precios_desde_lima": "17/12/2026",
+  "cambio_en_esta_lectura": true,
   "fuente": "Facilito — Osinergmin",
   "fuente_url": "https://www.facilito.gob.pe",
   "codigo_osinergmin": "7675",
@@ -13,7 +13,7 @@
     {
       "producto": "Diésel B5 S-50 UV",
       "oficial": "Diesel B5 S-50 UV",
-      "precio": 18.69,
+      "precio": 18.45,
       "estrella": true
     },
     {
